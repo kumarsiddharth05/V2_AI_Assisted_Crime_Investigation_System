@@ -1,0 +1,5 @@
+{
+  "name": "Crime Scene Spatial Mapping & Report Workspace",
+  "description": "Investigator workspace for 2D planar spatial mapping, homography rectification, Monte Carlo measurement uncertainty, and forensic PDF report generation.",
+  "requestFramePermissions": []
+}
